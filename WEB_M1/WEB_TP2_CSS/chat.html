@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marko+One&display=swap" rel="stylesheet">
+    <title>Chat</title>
+</head>
+<body>
+
+<header>
+    <h1>Chat en ligne</h1>
+
+    <nav class="menu">
+
+        <li><a href="accueil.html">Accueil</a> </li>|
+        <li><a href="chat.html">Chat</a></li> |
+        <li><a href="https://isen-nantes.fr" target="_blank"></a></li>
+        <li><img src="images/ISEN_Logo.png" alt="Logo ISEN" height="50"></li>    
+    </nav>
+
+    <hr>
+</header>
+
+<section>
+    <h2>Chat</h2>
+
+    <form>
+        <div>
+            <label for="channel-select">Canaux :</label>
+            <select id="channel-select">
+                <option value="general">Général</option>
+                <option value="random">Aléatoire</option>
+                <option value="projets">Projets</option>
+                <option value="aide">Aide</option>
+            </select>
+
+            <label for="refresh-delay">Rafraîchissement :</label>
+            <input type="number" id="refresh-delay" min="1" max="60" value="5">
+            secondes
+        </div>
+
+        <br>
+
+        <div>
+            <label for="chat-messages">Messages :</label><br>
+            <textarea id="chat-messages" cols="80" rows="10" readonly></textarea>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="message">Message :</label><br>
+            <input type="text" id="message" required>
+            <br><br>
+            <button type="button" onclick="window.location.href='authentification.html'">
+                Se déconnecter
+            </button>
+            <button type="submit">Envoyer</button>
+        </div>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; A3</p>
+    <p>
+        <a href="http://isen-nantes.fr" target="_blank">
+            Lien vers la page du Programmeur
+        </a>
+    </p>
+</footer>
+
+</body>
+</html>
